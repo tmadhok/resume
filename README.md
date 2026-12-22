@@ -1,3 +1,10 @@
-# resume
+# Tarun Madhok — Resume Library
 
-## Resume
+This repository contains role-focused resume versions.
+
+## Resume versions
+
+1. [HR Advisor / HR Operations / HR Technology](./Tarun_Madhok_HR_Advisor_Resume.md) — SAP HCM, Workday, SuccessFactors, ServiceNow, HR operations and analytics.
+2. [SAP Transformation Training Lead / Learning & Change Enablement](./Tarun_Madhok_SAP_Transformation_Training_Lead_Resume.md) — SAP Activate, SuccessFactors, Workday Learning, enterprise learning and change enablement.
+
+Use the version most closely aligned with the target role and tailor it to the job description before applying.
