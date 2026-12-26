@@ -56,7 +56,7 @@ Adobe Photoshop | Articulate 360
 
 ## PROFESSIONAL EXPERIENCE
 
-Learning Advisor – Learning Systems & HR Technology (May 2024 – Present)
+Learning Advisor – Learning Systems & HR Technology (May 2024 – May 2026)
 
 Transalta, Calgary, AB
 

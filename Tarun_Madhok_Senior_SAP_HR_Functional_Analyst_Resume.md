@@ -6,7 +6,7 @@ Calgary, AB | madhok.tarun@gmail.com
 
 ## Professional Summary
 
-Senior SAP HR Functional Analyst with 15+ years of hands-on experience in SAP HCM/S/4HANA, Workday, and SuccessFactors environments across the energy and utilities sectors. At Suncor, served as the functional workstream lead through a full enterprise Workday adoption, owning integration data logic via Workday EIB interfaces and validating across multiple tenants. Currently at TransAlta, leading the SuccessFactors-to-Workday transition while governing core HR master data and managing high-volume employee record migrations across corporate merger activities. Has consistently served as the bridge between HR business units, IS teams, and external system integrators — protecting clean-core principles, running fit-to-standard workshops, and keeping delivery risk in check. Comfortable facilitating design workshops, challenging unnecessary customizations, and owning go-live readiness from data validation through cutover.
+Senior SAP HR Functional Analyst with 15+ years of hands-on experience in SAP HCM/S/4HANA, Workday, and SuccessFactors environments across the energy and utilities sectors. At Suncor, served as the functional workstream lead through a full enterprise Workday adoption, owning integration data logic via Workday EIB interfaces and validating across multiple tenants. At TransAlta, led the SuccessFactors-to-Workday transition while governing core HR master data and managing high-volume employee record migrations across corporate merger activities. Has consistently served as the bridge between HR business units, IS teams, and external system integrators — protecting clean-core principles, running fit-to-standard workshops, and keeping delivery risk in check. Comfortable facilitating design workshops, challenging unnecessary customizations, and owning go-live readiness from data validation through cutover.
 
 ## Core Competencies
 
@@ -21,7 +21,7 @@ Senior SAP HR Functional Analyst with 15+ years of hands-on experience in SAP HC
 
 ### Senior HR Technology &amp; SAP Functional Analyst
 
-*TransAlta — Calgary, AB* | May 2024 – Present
+*TransAlta — Calgary, AB* | May 2024 – May 2026
 
 - Leading the functional mapping, data architecture design, and execution of a platform transition from SAP SuccessFactors to Workday — including cross-platform process alignment and core master data restructuring.
 - Conducting functional gap analyses between current HR operations and standard application capabilities, then designing automated intake workflows in ServiceNow to remove manual rework and processing bottlenecks.

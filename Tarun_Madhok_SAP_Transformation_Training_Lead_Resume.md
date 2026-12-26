@@ -21,7 +21,7 @@ SAP Transformation & Change • SAP Activate Methodology • Business Readiness 
 ## Professional Experience
 
 ### Learning Advisor – Learning Systems & HR Technology
-**TransAlta, Calgary, AB | May 2024 – Present**
+**TransAlta, Calgary, AB | May 2024 – May 2026**
 - Lead enterprise learning initiatives supporting HR technology transformation and workforce capability development across multiple business units.
 - Conduct enterprise learning needs analysis by collaborating with HR, IT, business leaders, and operational stakeholders to identify role-specific capability requirements.
 - Design competency-based learning pathways and curriculum structures aligned with business objectives and regulatory requirements.

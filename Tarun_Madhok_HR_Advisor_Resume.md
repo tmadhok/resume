@@ -21,7 +21,7 @@ HR Advisory & Business Support • HR Operations & Service Delivery • HRIS / H
 ## Professional Experience
 
 ### Learning Advisor – Learning Systems & HR Technology
-**TransAlta, Calgary, AB | May 2024 – Present**
+**TransAlta, Calgary, AB | May 2024 – May 2026**
 - Partner with HR, IT, business leaders, and operational stakeholders to resolve complex HR technology, data, process, and service issues and recommend sustainable solutions.
 - Serve as a subject matter expert for Workday, HR technology, learning systems, data structures, reporting, security, and business processes, providing guidance to HR and business stakeholders.
 - Analyze recurring system and process issues to identify root causes, data quality concerns, operational gaps, and opportunities for automation and service improvement.
