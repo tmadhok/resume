@@ -9,3 +9,26 @@ This repository contains role-focused resume versions.
 3. [Senior SAP HR / Workday Functional Analyst](./Tarun_Madhok_Senior_SAP_HR_Functional_Analyst_Resume.md) — SAP HCM, S/4HANA, Workday, SuccessFactors, data migration and fit-to-standard governance.
 
 Use the version most closely aligned with the target role and tailor it to the job description before applying.
+
+## Source Word documents
+
+- [2025 Learning and Development resume](./2025_Tarun_Madhok_Mar.docx)
+- [2026 SAP SuccessFactors / HRIS test lead resume (September)](./2026_SEP_TARUN_MADHOK_Test_lead_Transcanada.docx)
+- [2026 Learning and development resume (April)](./2026_Tarun_Madhok_Apr.docx)
+- [2026 SuccessFactors LMS consultant resume (IBM)](./2026_Tarun_Madhok_Apr_IBM.docx)
+- [2026 LMS administrator resume (February)](./2026_Tarun_Madhok_Feb.docx)
+- [2026 SAP transformation training lead resume (November)](./2026_Tarun_Madhok_NOV.docx)
+- [2026 learning and transformation resume (October)](./2026_Tarun_Madhok_OCT.docx)
+- [2026 Ernst & Young consulting resume](./2026_Tarun_Madhok_OCT_ERNST_YOUNG_EY_CONSULTING.docx)
+- [2026 EY consulting resume](./2026_Tarun_Madhok_OCT_EY_CONSULTING.docx)
+- [2026 PwC consultant resume](./2026_Tarun_Madhok_OCT_PWC_CONSULTANT.docx)
+- [2026 SAP transformation training lead resume (September)](./2026_Tarun_Madhok_Sep.docx)
+- [SAP SuccessFactors / HRIS test lead resume (September TransCanada)](./TARUN_MADHOK_-_SEP_Test_lead_Transcanada.docx)
+- [Cenovus HR advisor resume](./TARUN_MADHOK_Aug_2026_Cennovus_HR_Advisor.docx)
+- [City of Calgary HR advisor resume](./TARUN_MADHOK_Aug_2026_City_of_Calgary.docx)
+- [Learning project lead resume](./TARUN_MADHOK_Aug_2026_Learning_Prject_Lead_TC.docx)
+- [TC Energy SAP functional analyst resume](./TARUN_MADHOK_TC_Energy.docx)
+- [TransCanada test lead resume](./Tarun_Madhok_Aug_Test_Lead_TransCanada.docx)
+- [EY SAP SuccessFactors Learning Lead cover letter](./Tarun_Madhok_Cover_Letter_Ersnt_Young_EY_Consulting.docx)
+- [PwC SAP SuccessFactors Performance Management & Learning cover letter](./Tarun_Madhok_Cover_Letter_PWC_Calgary.docx)
+- [Nutrien SAP HR functional analyst resume](./Tarun_Madhok_July_Nutrien.docx)
